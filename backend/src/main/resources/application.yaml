@@ -1,3 +1,20 @@
 spring:
   application:
     name: salesflow
+
+  datasource:
+      url: jdbc:postgresql://localhost:5433/salesflow
+      username: ${DB_USER}
+      password: ${DB_PASSWORD}
+      driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+  flyway:
+      enabled: true
+      locations: classpath:db/migration
+      validate-on-migrate: true
+
+

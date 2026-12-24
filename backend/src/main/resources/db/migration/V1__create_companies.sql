@@ -4,3 +4,5 @@ CREATE TABLE companies (
     created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
+
+
